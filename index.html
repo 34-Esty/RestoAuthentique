@@ -1,0 +1,1325 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes" />
+    <meta name="description"
+        content="Restaurant l'Authentique – Cuisine africaine traditionnelle à Yamoussoukro, Route d'Abidjan. Réservez votre table." />
+    <meta name="keywords"
+        content="restaurant yamoussoukro, cuisine africaine, restaurant route abidjan, restaurant ivoirien traditionnel" />
+    <meta property="og:title" content="Restaurant l'Authentique – Yamoussoukro" />
+    <meta property="og:description" content="Découvrez les saveurs authentiques de l'Afrique à Yamoussoukro" />
+    <title>Restaurant l'Authentique – Yamoussoukro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Jost:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- NOTIFICATION -->
+    <div class="notif" id="notif" role="alert" aria-live="polite"></div>
+
+    <!-- MOBILE MENU -->
+    <div class="mob" id="mob">
+        <button class="mob-close" onclick="closeMob()">✕</button>
+        <a href="#hero" onclick="closeMob()" data-fr="Accueil" data-en="Home">Accueil</a>
+        <a href="#about" onclick="closeMob()" data-fr="À Propos" data-en="About">À Propos</a>
+        <a href="#menu" onclick="closeMob()" data-fr="Notre Menu" data-en="Our Menu">Notre Menu</a>
+        <a href="#reservation" onclick="closeMob()" data-fr="Réservation" data-en="Reservation">Réservation</a>
+        <a href="#gallery" onclick="closeMob()" data-fr="Galerie" data-en="Gallery">Galerie</a>
+        <a href="#reviews" onclick="closeMob()" data-fr="Avis" data-en="Reviews">Avis</a>
+        <a href="#contact" onclick="closeMob()" data-fr="Contact" data-en="Contact">Contact</a>
+        <div class="mob-actions">
+            <button class="btn-lang" onclick="toggleLang()" id="mobLang"><span class="globe">🌍</span> <span
+                    class="lang-label">EN</span></button>
+            <a href="tel:0748561317" class="btn btn-gold btn-sm">📞 Appeler</a>
+        </div>
+    </div>
+
+    <!-- ═══ HEADER ═══ -->
+    <header id="hdr">
+        <nav class="nav">
+            <a href="#hero" class="logo" aria-label="Restaurant l'Authentique – Accueil">
+                <div class="logo-ring">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M11 2v7.5c0 1.6.9 3 2.3 3.7L12 22h2l-1.3-8.8C14.1 12.5 15 11.1 15 9.5V2h-1.5v5H12V2H11zM5.5 2C4 2 3 4.5 3 6.5v3C3 11 4.2 12.2 5.5 12.5V22H7V12.5C8.3 12.2 9.5 11 9.5 9.5v-3C9.5 4.5 8.5 2 7 2H5.5z" />
+                    </svg>
+                </div>
+                <div class="logo-words">
+                    <span>L'Authentique</span>
+                    <small>Restaurant · Yamoussoukro</small>
+                </div>
+            </a>
+            <ul role="list">
+                <li><a href="#about" data-fr="À Propos" data-en="About">À Propos</a></li>
+                <li><a href="#menu" data-fr="Notre Menu" data-en="Our Menu">Notre Menu</a></li>
+                <li><a href="#reservation" data-fr="Réservation" data-en="Reservation">Réservation</a></li>
+                <li><a href="#gallery" data-fr="Galerie" data-en="Gallery">Galerie</a></li>
+                <li><a href="#reviews" data-fr="Avis" data-en="Reviews">Avis</a></li>
+                <li><a href="#contact" data-fr="Contact" data-en="Contact">Contact</a></li>
+            </ul>
+            <div class="nav-end">
+                <button class="btn-lang" onclick="toggleLang()" id="langBtn" aria-label="Changer la langue">
+                    <span class="globe">🌍</span> <span class="lang-label">EN</span>
+                </button>
+                <a href="tel:0748561317" class="btn-call-nav" aria-label="Appeler le restaurant">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
+                    </svg>
+                    <span class="btn-call-label" data-fr="Appeler" data-en="Call">Appeler</span>
+                </a>
+                <button class="hamburger" id="hamb" onclick="openMob()" aria-label="Menu" aria-expanded="false">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ═══════════════════════════════════════════
+     HERO
+════════════════════════════════════════════ -->
+    <section class="hero" id="hero">
+        <div class="hero-photo" id="heroBg"></div>
+        <div class="hero-ov1" aria-hidden="true"></div>
+        <div class="hero-ov2" aria-hidden="true"></div>
+        <div class="hero-vignette" aria-hidden="true"></div>
+
+        <div class="hero-inner">
+            <div class="hero-orn">
+                <div class="hero-orn-line"></div>
+                <span data-fr="Cuisine Africaine Traditionnelle" data-en="Traditional African Cuisine">Cuisine Africaine
+                    Traditionnelle</span>
+                <div class="hero-orn-line r"></div>
+            </div>
+
+            <h1>
+                <span data-fr="Découvrez les" data-en="Discover the">Découvrez les</span><br />
+                <em data-fr="saveurs authentiques" data-en="authentic flavours">saveurs authentiques</em><br />
+                <span data-fr="de l'Afrique" data-en="of Africa">de l'Afrique</span>
+            </h1>
+
+            <p class="hero-desc"
+                data-fr="Un voyage culinaire exceptionnel au cœur de la tradition ivoirienne, sur la Route d'Abidjan à Yamoussoukro. Tables élégamment dressées, cuisine du terroir, accueil chaleureux."
+                data-en="An exceptional culinary journey into the heart of Ivorian tradition, situated on the road to Abidjan, Yamoussoukro. Elegantly set tables, local cuisine, warm welcome.">
+                Un voyage culinaire exceptionnel au cœur de la tradition ivoirienne, sur la Route d'Abidjan à Yamoussoukro.
+                Tables élégamment dressées, cuisine du terroir, accueil chaleureux.
+            </p>
+
+            <div class="hero-ctas">
+                <a href="#reservation" class="btn btn-gold" data-fr="📅 Réserver une table" data-en="📅 Book a table">📅
+                    Réserver une table</a>
+                <a href="#menu" class="btn btn-outline-lt" data-fr="🍽 Voir le menu" data-en="🍽 View the menu">🍽 Voir le
+                    menu</a>
+            </div>
+
+            <div class="hero-stats">
+                <div class="hstat">
+                    <span class="hstat-num">15+</span>
+                    <span class="hstat-lbl" data-fr="Ans d'excellence" data-en="Years of excellence">Ans d'excellence</span>
+                </div>
+                <div class="hstat">
+                    <span class="hstat-num">4.8★</span>
+                    <span class="hstat-lbl" data-fr="Note clients" data-en="Customer rating">Note clients</span>
+                </div>
+                <div class="hstat">
+                    <span class="hstat-num">1 200+</span>
+                    <span class="hstat-lbl" data-fr="Convives servis" data-en="Guests served">Convives servis</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-scroll" aria-hidden="true">
+            <span data-fr="Défiler" data-en="Scroll">Défiler</span>
+            <div class="scroll-bar"></div>
+        </div>
+    </section>
+
+    <!-- HOURS RIBBON -->
+    <div class="hours-ribbon">
+        <div class="hours-inner">
+            <div class="h-item">
+                <div class="h-ico">🕐</div>
+                <div>
+                    <span class="h-lbl" data-fr="Déjeuner" data-en="Lunch">Déjeuner</span>
+                    <div class="h-val">12h30 – 14h30</div>
+                </div>
+            </div>
+            <div class="h-sep"></div>
+            <div class="h-item">
+                <div class="h-ico">🌙</div>
+                <div>
+                    <span class="h-lbl" data-fr="Dîner" data-en="Dinner">Dîner</span>
+                    <div class="h-val">18h00 – 22h30</div>
+                </div>
+            </div>
+            <div class="h-sep"></div>
+            <div class="h-item">
+                <div class="h-ico">
+                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"
+                            fill="#C8A84B" />
+                        <circle cx="12" cy="9" r="2.5" fill="#2C1508" />
+                    </svg>
+                </div>
+                <div>
+                    <span class="h-lbl" data-fr="Adresse" data-en="Address">Adresse</span>
+                    <div class="h-val" data-fr="Route d'Abidjan, Yamoussoukro" data-en="Abidjan Road, Yamoussoukro">Route
+                        d'Abidjan, Yamoussoukro</div>
+                </div>
+            </div>
+            <div class="h-sep"></div>
+            <div class="h-item">
+                <div class="h-ico">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"
+                            fill="#C8A84B" />
+                    </svg>
+                </div>
+                <div>
+                    <span class="h-lbl" data-fr="Téléphone" data-en="Phone">Téléphone</span>
+                    <div class="h-val"><a href="tel:0748561317" style="color:inherit;">07 48 56 13 17</a></div>
+                </div>
+            </div>
+            <a href="#reservation" class="btn btn-gold btn-sm" data-fr="Réserver →" data-en="Book now →"
+                style="margin-left:auto;">Réserver →</a>
+        </div>
+    </div>
+
+    <div class="kente"></div>
+
+    <!-- ═══ SPECIALS ═══ -->
+    <section id="specials">
+        <div class="mx tc">
+            <span class="s-tag" data-fr="Nos Spécialités" data-en="Our Specialities">Nos Spécialités</span>
+            <h2 class="s-title" data-fr="Une cuisine qui raconte l'Afrique" data-en="A cuisine that tells Africa's story">
+                Une cuisine qui raconte l'Afrique
+            </h2>
+            <p class="s-lead" data-fr="Chaque plat est une invitation au voyage, préparé avec des recettes transmises de génération en génération." data-en="Each dish is an invitation to travel, prepared with recipes passed down through generations.">
+                Chaque plat est une invitation au voyage, préparé avec des recettes transmises de génération en génération.
+            </p>
+
+            <div class="spec-grid">
+
+                <!-- ============================================================
+                     SPÉCIALITÉ 1 - Plats Traditionnels
+                     ⬇️ INSÉREZ VOTRE IMAGE ICI (remplacez l'URL src) ⬇️
+                     Taille recommandée : 400x300px minimum, format JPG ou WebP
+                ============================================================ -->
+                <div class="spec-card">
+                    <div class="spec-emo" style="background:linear-gradient(135deg,#2a1608,#503010);">
+                        <img src="images/att poi.jpg"
+                            alt="Plats traditionnels africains"
+                            loading="lazy"
+                            onerror="this.style.display='none';this.parentElement.querySelector('.spec-emoji-fallback').style.display='flex';" />
+                        <span class="spec-emoji-fallback" style="display:none;font-size:clamp(40px,6vw,62px);">🍛</span>
+                    </div>
+                    <div class="spec-body">
+                        <h3 data-fr="Plats Traditionnels" data-en="Traditional Dishes">Plats Traditionnels</h3>
+                        <p data-fr="Attiéké, Foutou, Riz gras et spécialités ivoiriennes préparées avec soin." data-en="Attiéké, Foutou, Jollof rice and Ivorian specialties carefully prepared.">
+                            Attiéké, Foutou, Riz gras et spécialités ivoiriennes préparées avec soin.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- ============================================================
+                     SPÉCIALITÉ 2 - Grillades au Feu de Bois
+                     ⬇️ INSÉREZ VOTRE IMAGE ICI (remplacez l'URL src) ⬇️
+                ============================================================ -->
+                <div class="spec-card">
+                    <div class="spec-emo" style="background:linear-gradient(135deg,#3a1608,#6a2a10);">
+                        <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=400&h=300&fit=crop&crop=center&auto=format"
+                            alt="Grillades"
+                            loading="lazy"
+                            onerror="this.style.display='none';this.parentElement.querySelector('.spec-emoji-fallback').style.display='flex';" />
+                        <span class="spec-emoji-fallback" style="display:none;font-size:clamp(40px,6vw,62px);">🔥</span>
+                    </div>
+                    <div class="spec-body">
+                        <h3 data-fr="Grillades" data-en="Grills">Grillades</h3>
+                        <p data-fr="Viandes et poissons marinés, grillés lentement à la braise de bois." data-en="Marinated meats and fish, slow-grilled on wood embers.">
+                            Viandes et poissons marinés, grillés lentement à la braise de bois.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- ============================================================
+                     SPÉCIALITÉ 3 - Poissons Frais
+                     ⬇️ INSÉREZ VOTRE IMAGE ICI (remplacez l'URL src) ⬇️
+                ============================================================ -->
+                <div class="spec-card">
+                    <div class="spec-emo" style="background:linear-gradient(135deg,#081828,#183860);">
+                        <img src="images/pf.jpg"
+                            alt="Poissons frais"
+                            loading="lazy"
+                            onerror="this.style.display='none';this.parentElement.querySelector('.spec-emoji-fallback').style.display='flex';" />
+                        <span class="spec-emoji-fallback" style="display:none;font-size:clamp(40px,6vw,62px);">🐟</span>
+                    </div>
+                    <div class="spec-body">
+                        <h3 data-fr="Poissons Frais" data-en="Fresh Fish">Poissons Frais</h3>
+                        <p data-fr="Poissons du terroir selon les recettes ancestrales de la région." data-en="Local fish prepared with ancestral regional recipes.">
+                            Poissons du terroir selon les recettes ancestrales de la région.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- ============================================================
+                     SPÉCIALITÉ 4 - Boissons Locales
+                     ⬇️ INSÉREZ VOTRE IMAGE ICI (remplacez l'URL src) ⬇️
+                ============================================================ -->
+                <div class="spec-card">
+                    <div class="spec-emo" style="background:linear-gradient(135deg,#2a0820,#5a1050);">
+                        <img src="images/bissap.jpg"
+                            alt="Boissons locales"
+                            loading="lazy"
+                            onerror="this.style.display='none';this.parentElement.querySelector('.spec-emoji-fallback').style.display='flex';" />
+                        <span class="spec-emoji-fallback" style="display:none;font-size:clamp(40px,6vw,62px);">🍹</span>
+                    </div>
+                    <div class="spec-body">
+                        <h3 data-fr="Boissons Locales" data-en="Local Drinks">Boissons Locales</h3>
+                        <p data-fr="Bissap, Gnamakoudji, Gingembre et jus de fruits frais du verger." data-en="Bissap, Gnamakoudji, Ginger and fresh orchard fruit juices.">
+                            Bissap, Gnamakoudji, Gingembre et jus de fruits frais du verger.
+                        </p>
+                    </div>
+                </div>
+
+            </div><!-- fin spec-grid -->
+        </div>
+    </section>
+    <div class="kente"></div>
+
+    <!-- ═══ ABOUT ═══ -->
+    <section id="about">
+        <div class="mx">
+            <div class="about-grid">
+                <div class="about-frame">
+                    <div class="about-img">
+                        <!-- ============================================================
+                           IMAGE 1 - ABOUT (intérieur du restaurant)
+                           Remplacez l'URL ci-dessous par votre propre image.
+                           Taille recommandée : 800x600px minimum, format JPG ou WebP.
+                      ============================================================ -->
+                        <img
+                            src="https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?w=800&q=85&auto=format&fit=crop&crop=center"
+                            alt="Intérieur du Restaurant l'Authentique" loading="lazy"
+                            onerror="this.style.display='none';this.parentElement.style.background='linear-gradient(135deg,#2a1008,#4a2010)';this.parentElement.innerHTML='<span style=font-size:88px>🍽️</span>'" />
+                    </div>
+                    <div class="about-badge">
+                        <strong>15+</strong>
+                        <span data-fr="Ans d'Excellence" data-en="Years of Excellence">Ans d'Excellence</span>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <span class="s-tag" data-fr="Notre Histoire" data-en="Our Story">Notre Histoire</span>
+                    <h2 class="s-title s-title-lt" data-fr="Une passion pour la cuisine africaine authentique"
+                        data-en="A passion for authentic African cuisine">Une passion pour la cuisine africaine authentique</h2>
+                    <p class="s-lead s-lead-lt"
+                        data-fr="Fondé sur la Route d'Abidjan à Yamoussoukro, Restaurant l'Authentique a été fondé d'un amour profond pour la cuisine africaine traditionnelle. Depuis plus de 15 ans, nous accueillons nos convives dans un cadre chaleureux avec des tables élégamment dressées et une cuisine qui célèbre la richesse des saveurs ivoiriennes."
+                        data-en="Founded on the Route d'Abidjan in Yamoussoukro, Restaurant l'Authentique was established from a deep love of traditional African cuisine. For over 15 years, we welcome our guests in a warm setting with elegantly set tables and a cuisine that celebrates the richness of Ivorian flavours.">
+                        Fondé sur la Route d'Abidjan à Yamoussoukro, Restaurant l'Authentique a été fondé d'un amour profond pour la
+                        cuisine africaine traditionnelle. Depuis plus de 15 ans, nous accueillons nos convives dans un cadre
+                        chaleureux avec des tables élégamment dressées et une cuisine qui célèbre la richesse des saveurs
+                        ivoiriennes.</p>
+                    <div class="val-grid">
+                        <div class="val">
+                            <h4 data-fr="🌿 Authenticité" data-en="🌿 Authenticity">🌿 Authenticité</h4>
+                            <p data-fr="Recettes traditionnelles préservées avec soin"
+                                data-en="Traditional recipes carefully preserved">Recettes traditionnelles préservées avec soin</p>
+                        </div>
+                        <div class="val">
+                            <h4 data-fr="🌱 Fraîcheur" data-en="🌱 Freshness">🌱 Fraîcheur</h4>
+                            <p data-fr="Ingrédients locaux et frais chaque jour" data-en="Fresh local ingredients every day">
+                                Ingrédients locaux et frais chaque jour</p>
+                        </div>
+                        <div class="val">
+                            <h4 data-fr="🤝 Hospitalité" data-en="🤝 Hospitality">🤝 Hospitalité</h4>
+                            <p data-fr="Un accueil chaleureux à l'africaine" data-en="A warm, African-style welcome">Un accueil
+                                chaleureux à l'africaine</p>
+                        </div>
+                        <div class="val">
+                            <h4 data-fr="🏆 Excellence" data-en="🏆 Excellence">🏆 Excellence</h4>
+                            <p data-fr="Un service irréprochable depuis 15 ans" data-en="Impeccable service for 15 years">Un service
+                                irréprochable depuis 15 ans</p>
+                        </div>
+                    </div>
+                    <a href="#reservation" class="btn btn-gold" style="margin-top:28px;" data-fr="Réserver votre table →"
+                        data-en="Book your table →">Réserver votre table →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="kente"></div>
+
+    <!-- ═══ MENU ═══ -->
+    <section id="menu">
+        <div class="mx">
+            <div class="tc" style="margin-bottom:32px;">
+                <span class="s-tag" data-fr="Notre Carte" data-en="Our Menu">Notre Carte</span>
+                <h2 class="s-title" data-fr="Des plats qui font voyager" data-en="Dishes that take you on a journey">Des plats
+                    qui font voyager</h2>
+                <p class="s-lead"
+                    data-fr="Explorez notre sélection de plats africains authentiques, préparés avec amour et les épices du terroir."
+                    data-en="Explore our selection of authentic African dishes, prepared with love and local spices.">Explorez
+                    notre sélection de plats africains authentiques, préparés avec amour et les épices du terroir.</p>
+            </div>
+            <div class="menu-ctrl">
+                <div class="menu-srch">
+                    <span class="ico">🔍</span>
+                    <input type="text" id="menuSearch" placeholder="Rechercher un plat..." oninput="filterMenu()"
+                        aria-label="Rechercher un plat" />
+                </div>
+                <div class="cats">
+                    <button class="cat on" onclick="filterCat(this,'all')" data-fr="Tous" data-en="All">Tous</button>
+                    <button class="cat" onclick="filterCat(this,'entrees')" data-fr="🥗 Entrées" data-en="🥗 Starters">🥗
+                        Entrées</button>
+                    <button class="cat" onclick="filterCat(this,'plats')" data-fr="🍛 Traditionnels" data-en="🍛 Traditional">🍛
+                        Traditionnels</button>
+                    <button class="cat" onclick="filterCat(this,'grillades')" data-fr="🔥 Grillades" data-en="🔥 Grills">🔥
+                        Grillades</button>
+                    <button class="cat" onclick="filterCat(this,'poissons')" data-fr="🐟 Poissons" data-en="🐟 Fish">🐟
+                        Poissons</button>
+                    <button class="cat" onclick="filterCat(this,'desserts')" data-fr="🍮 Desserts" data-en="🍮 Desserts">🍮
+                        Desserts</button>
+                    <button class="cat" onclick="filterCat(this,'boissons')" data-fr="🍹 Boissons" data-en="🍹 Drinks">🍹
+                        Boissons</button>
+                </div>
+            </div>
+            <div class="dish-grid" id="dishGrid">
+
+                <!-- ============================================================
+                   DISH 1 - Salade de crudités africaine (Entrée)
+                   Remplacez l'URL src par l'image de votre salade.
+                   Taille recommandée : 400x300px.
+              ============================================================ -->
+                <div class="dish" data-cat="entrees" data-name-fr="salade de crudités africaine"
+                    data-name-en="african vegetable salad">
+                    <div class="dish-img">
+                        <span class="dish-badge" data-fr="Entrée" data-en="Starter">Entrée</span>
+                        <!-- ⬇️ INSÉREZ VOTRE IMAGE ICI ⬇️ -->
+                        <img src="images/salade.jpg"
+                            alt="Salade de crudités africaine" loading="lazy"
+                            onerror="this.style.display='none';this.parentElement.querySelector('.dish-emoji-fallback').style.display='flex';" />
+                        <span class="dish-emoji-fallback" style="display:none;">🥗</span>
+                    </div>
+                    <div class="dish-body">
+                        <div class="dish-name" data-fr="Salade de crudités africaine" data-en="African vegetable salad">Salade de
+                            crudités africaine</div>
+                        <div class="dish-desc" data-fr="Légumes frais du marché, vinaigrette citron vert et épices locales"
+                            data-en="Fresh market vegetables, lime vinaigrette and local spices">Légumes frais du marché,
+                            vinaigrette
+                            citron vert et épices locales</div>
+                        <div class="dish-footer"><span class="dish-price">2 500 <sub>FCFA</sub></span></div>
+                    </div>
+                </div>
+
+                <!-- ============================================================
+                   DISH 2 - Soupe d'arachides maison (Entrée)
+              ============================================================ -->
+                <div class="dish" data-cat="entrees" data-name-fr="soupe d'arachides maison"
+                    data-name-en="homemade peanut soup">
+                    <div class="dish-img">
+                        <span class="dish-badge" data-fr="Entrée" data-en="Starter">Entrée</span>
+                        <!-- ⬇️ INSÉREZ VOTRE IMAGE ICI ⬇️ -->
+                        <img src="images/sauce arachide1.jpg"
+                            alt="Soupe d'arachides maison" loading="lazy"
+                            onerror="this.style.display='none';this.parentElement.querySelector('.dish-emoji-fallback').style.display='flex';" />
+                        <span class="dish-emoji-fallback" style="display:none;">🍲</span>
+                    </div>
+                    <div class="dish-body">
+                        <div class="dish-name" data-fr="Soupe d'arachides maison" data-en="Homemade peanut soup">Soupe d'arachides
+                            maison</div>
+                        <div class="dish-desc" data-fr="Sauce d'arachides avec foutou banane"
+                            data-en="Peanut Sauce with Pounded Plantain">Sauce d'arachides avec foutou banane
+                        </div>
+                        <div class="dish-footer"><span class="dish-price">3 000 <sub>FCFA</sub></span></div>
+                    </div>
+                </div>
+
+                <!-- ============================================================
+                   DISH 3 - Attiéké poulet braisé (Plat traditionnel)
+              ============================================================ -->
+                <div class="dish" data-cat="plats" data-name-fr="attiéké poulet braisé" data-name-en="braised chicken attiéké">
+                    <div class="dish-img">
+                        <span class="dish-badge" style="background:rgba(200,168,75,.85);color:#2C1508;">Signature</span>
+                        <!-- ⬇️ INSÉREZ VOTRE IMAGE ICI ⬇️ -->
+                        <img src="images/attieke1.jpg"
+                            alt="Attiéké poulet braisé" loading="lazy"
+                            onerror="this.style.display='none';this.parentElement.querySelector('.dish-emoji-fallback').style.display='flex';" />
+                        <span class="dish-emoji-fallback" style="display:none;">🍗</span>
+                    </div>
+                    <div class="dish-body">
+                        <div class="dish-name" data-fr="Attiéké poulet braisé" data-en="Braised chicken attiéké">Attiéké poulet
+                            braisé</div>
+                        <div class="dish-desc" data-fr="Semoule de manioc fraîche, poulet aux épices ivoiriennes, tomates, oignons"
+                            data-en="Fresh cassava semolina, chicken in Ivorian spices, tomatoes, onions">Semoule de manioc
+                            fraîche,
+                            poulet aux épices ivoiriennes, tomates, oignons</div>
+                        <div class="dish-footer"><span class="dish-price">4 500 <sub>FCFA</sub></span></div>
+                    </div>
+                </div>
+
+                <!-- ============================================================
+                   DISH 4 - Foutou banane & sauce graine(Plat traditionnel)
+              ============================================================ -->
+                <div class="dish" data-cat="plats" data-name-fr="foutou banane & sauce graine"
+                    data-name-en="Pounded plantain & palm nut soup">
+                    <div class="dish-img">
+                        <!-- ⬇️ INSÉREZ VOTRE IMAGE ICI ⬇️ -->
+                        <img src="images/foutou banane grain.jpg"
+                            alt="Foutou banane & sauce graine" loading="lazy"
+                            onerror="this.style.display='none';this.parentElement.querySelector('.dish-emoji-fallback').style.display='flex';" />
+                        <span class="dish-emoji-fallback" style="display:none;">🫙</span>
+                    </div>
+                    <div class="dish-body">
+                        <div class="dish-name" data-fr="Foutou banane & sauce graine" data-en="Pounded plantain & palm nut soup">
+                            Foutou banane & sauce graine</div>
+                        <div class="dish-desc" data-fr="Foutou banane & sauce graine avec escargot"
+                            data-en="Pounded plantain & palm nut soup with snail">Foutou banane, sauce graine avec escargot.
+                        </div>
+                        <div class="dish-footer"><span class="dish-price">5 000 <sub>FCFA</sub></span></div>
+                    </div>
+                </div>
+
+                <!-- ============================================================
+                   DISH 5 - Riz gras à la viande (Plat traditionnel)
+              ============================================================ -->
+                <div class="dish" data-cat="plats" data-name-fr="riz gras à la viande" data-name-en="jollof rice with meat">
+                    <div class="dish-img">
+                        <!-- ⬇️ INSÉREZ VOTRE IMAGE ICI ⬇️ -->
+                        <img src="images/joloff.png"
+                            alt="Riz gras à la viande" loading="lazy"
+                            onerror="this.style.display='none';this.parentElement.querySelector('.dish-emoji-fallback').style.display='flex';" />
+                        <span class="dish-emoji-fallback" style="display:none;">🍚</span>
+                    </div>
+                    <div class="dish-body">
+                        <div class="dish-name" data-fr="Riz gras à la viande" data-en="Jollof rice with meat">Riz gras à la viande
+                        </div>
+                        <div class="dish-desc" data-fr="Riz mijoté aux légumes du marché, bœuf tendre et épices africaines"
+                            data-en="Simmered rice with market vegetables, tender beef and African spices">Riz mijoté aux légumes
+                            du
+                            marché, bœuf tendre et épices africaines</div>
+                        <div class="dish-footer"><span class="dish-price">5 500 <sub>FCFA</sub></span></div>
+                    </div>
+                </div>
+
+                <!-- ============================================================
+                   DISH 6 - Brochettes de bœuf marinées (Grillade)
+              ============================================================ -->
+                <div class="dish" data-cat="grillades" data-name-fr="brochettes de bœuf marinées"
+                    data-name-en="marinated beef skewers">
+                    <div class="dish-img">
+                        <span class="dish-badge" data-fr="Grillade" data-en="Grill">Grillade</span>
+                        <!-- ⬇️ INSÉREZ VOTRE IMAGE ICI ⬇️ -->
+                        <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=400&h=300&fit=crop&crop=center&auto=format"
+                            alt="Brochettes de bœuf marinées" loading="lazy"
+                            onerror="this.style.display='none';this.parentElement.querySelector('.dish-emoji-fallback').style.display='flex';" />
+                        <span class="dish-emoji-fallback" style="display:none;">🥩</span>
+                    </div>
+                    <div class="dish-body">
+                        <div class="dish-name" data-fr="Brochettes de bœuf marinées" data-en="Marinated beef skewers">Brochettes
+                            de
+                            bœuf marinées</div>
+                        <div class="dish-desc" data-fr="Brochettes aux épices, grillées au feu de bois, attiéké inclus"
+                            data-en="Spiced skewers, wood-grilled, attiéké included">Brochettes aux épices, grillées au feu de
+                            bois,
+                            attiéké inclus</div>
+                        <div class="dish-footer"><span class="dish-price">6 000 <sub>FCFA</sub></span></div>
+                    </div>
+                </div>
+
+                <!-- ============================================================
+                   DISH 7 - Poulet entier grillé braise (Grillade)
+              ============================================================ -->
+                <div class="dish" data-cat="grillades" data-name-fr="poulet entier grillé & braisé"
+                    data-name-en="whole  grilled chicken & roasted">
+                    <div class="dish-img">
+                        <span class="dish-badge" data-fr="Grillade" data-en="Grill">Grillade</span>
+                        <!-- ⬇️ INSÉREZ VOTRE IMAGE ICI ⬇️ -->
+                        <img src="images/roasted.jpg"
+                            alt="Poulet entier grillé & braise" loading="lazy"
+                            onerror="this.style.display='none';this.parentElement.querySelector('.dish-emoji-fallback').style.display='flex';" />
+                        <span class="dish-emoji-fallback" style="display:none;">🍖</span>
+                    </div>
+                    <div class="dish-body">
+                        <div class="dish-name" data-fr="Poulet entier grillé & braise" data-en="Whole grilled chicken & roasted">
+                            Poulet
+                            entier grillé & braisé</div>
+                        <div class="dish-desc" data-fr="Poulet fermier mariné 24h, braise de bois, sauce piment maison"
+                            data-en="Farm chicken marinated 24h, wood embers, homemade chilli sauce">Poulet fermier mariné 24h,
+                            braise
+                            de bois, sauce piment maison</div>
+                        <div class="dish-footer"><span class="dish-price">8 000 <sub>FCFA</sub></span></div>
+                    </div>
+                </div>
+
+                <!-- ============================================================
+                   DISH 8 - Poisson braisé entier (Poisson)
+              ============================================================ -->
+                <div class="dish" data-cat="poissons" data-name-fr="poisson braisé entier" data-name-en="whole braised fish">
+                    <div class="dish-img">
+                        <span class="dish-badge" data-fr="Poisson" data-en="Fish">Poisson</span>
+                        <!-- ⬇️ INSÉREZ VOTRE IMAGE ICI ⬇️ -->
+                        <img src="images/pousson braise.jpg"
+                            alt="Poisson braisé entier" loading="lazy"
+                            onerror="this.style.display='none';this.parentElement.querySelector('.dish-emoji-fallback').style.display='flex';" />
+                        <span class="dish-emoji-fallback" style="display:none;">🐟</span>
+                    </div>
+                    <div class="dish-body">
+                        <div class="dish-name" data-fr="Poisson braisé entier" data-en="Whole braised fish">Poisson braisé entier
+                        </div>
+                        <div class="dish-desc" data-fr="Poisson frais du lac, herbes et épices locales, braisé à la perfection"
+                            data-en="Fresh lake fish, local herbs and spices, braised to perfection">Poisson frais du lac, herbes
+                            et
+                            épices locales, braisé à la perfection</div>
+                        <div class="dish-footer"><span class="dish-price">6 500 <sub>FCFA</sub></span></div>
+                    </div>
+                </div>
+
+                <!-- ============================================================
+                   DISH 9 - Thiéboudienne (Poisson)
+              ============================================================ -->
+                <div class="dish" data-cat="poissons" data-name-fr="thiéboudienne" data-name-en="thiéboudienne fish rice">
+                    <div class="dish-img">
+                        <span class="dish-badge" data-fr="Poisson" data-en="Fish">Poisson</span>
+                        <!-- ⬇️ INSÉREZ VOTRE IMAGE ICI ⬇️ -->
+                        <img src="images/pousson riz.jpg"
+                            alt="Thiéboudienne" loading="lazy"
+                            onerror="this.style.display='none';this.parentElement.querySelector('.dish-emoji-fallback').style.display='flex';" />
+                        <span class="dish-emoji-fallback" style="display:none;">🍱</span>
+                    </div>
+                    <div class="dish-body">
+                        <div class="dish-name" data-fr="Thiéboudienne" data-en="Thiéboudienne">Thiéboudienne</div>
+                        <div class="dish-desc" data-fr="Riz au poisson, légumes du jardin, sauce tomate épicée"
+                            data-en="Fish rice, garden vegetables, spiced tomato sauce">Riz au poisson, légumes du jardin, sauce
+                            tomate épicée</div>
+                        <div class="dish-footer"><span class="dish-price">5 500 <sub>FCFA</sub></span></div>
+                    </div>
+                </div>
+
+                <!-- ============================================================
+                   DISH 10 - Beignets de banane plantain (Dessert)
+              ============================================================ -->
+                <div class="dish" data-cat="desserts" data-name-fr="beignets de banane plantain"
+                    data-name-en="plantain fritters">
+                    <div class="dish-img">
+                        <span class="dish-badge" data-fr="Dessert" data-en="Dessert">Dessert</span>
+                        <!-- ⬇️ INSÉREZ VOTRE IMAGE ICI ⬇️ -->
+                        <img src="images/claclo2.jpg"
+                            alt="Beignets de banane plantain" loading="lazy"
+                            onerror="this.style.display='none';this.parentElement.querySelector('.dish-emoji-fallback').style.display='flex';" />
+                        <span class="dish-emoji-fallback" style="display:none;">🍌</span>
+                    </div>
+                    <div class="dish-body">
+                        <div class="dish-name" data-fr="Beignets de banane plantain(claclo)" data-en="Plantain fritters">
+                            Beignets de
+                            banane plantain</div>
+                        <div class="dish-desc" data-fr="Beignets de plantain dorés, avec pâte de piments"
+                            data-en="Golden Plantain Fritters with Spicy Chili Paste">Beignets de plantain dorés, avec pâte de
+                            piments
+                        </div>
+                        <div class="dish-footer"><span class="dish-price">1 500 <sub>FCFA</sub></span></div>
+                    </div>
+                </div>
+
+                <!-- ============================================================
+                   DISH 11 - Thiakry mangue fraîche (Dessert)
+              ============================================================ -->
+                <div class="dish" data-cat="desserts" data-name-fr="thiakry mangue fraîche"
+                    data-name-en="thiakry with fresh mango">
+                    <div class="dish-img">
+                        <span class="dish-badge" data-fr="Dessert" data-en="Dessert">Dessert</span>
+                        <!-- ⬇️ INSÉREZ VOTRE IMAGE ICI ⬇️ -->
+                        <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=400&h=300&fit=crop&crop=center&auto=format"
+                            alt="Thiakry mangue fraîche" loading="lazy"
+                            onerror="this.style.display='none';this.parentElement.querySelector('.dish-emoji-fallback').style.display='flex';" />
+                        <span class="dish-emoji-fallback" style="display:none;">🥭</span>
+                    </div>
+                    <div class="dish-body">
+                        <div class="dish-name" data-fr="Thiakry mangue fraîche" data-en="Thiakry with fresh mango">Thiakry mangue
+                            fraîche</div>
+                        <div class="dish-desc" data-fr="Semoule de mil sucrée, crème fraîche, mangue fraîche du verger"
+                            data-en="Sweet millet semolina, fresh cream, orchard mango">Semoule de mil sucrée, crème fraîche,
+                            mangue
+                            fraîche du verger</div>
+                        <div class="dish-footer"><span class="dish-price">2 000 <sub>FCFA</sub></span></div>
+                    </div>
+                </div>
+
+                <!-- ============================================================
+                   DISH 12 - Jus de Bissap maison (Boisson)
+              ============================================================ -->
+                <div class="dish" data-cat="boissons" data-name-fr="jus de bissap maison" data-name-en="homemade bissap juice">
+                    <div class="dish-img">
+                        <span class="dish-badge" data-fr="Boisson" data-en="Drink">Boisson</span>
+                        <!-- ⬇️ INSÉREZ VOTRE IMAGE ICI ⬇️ -->
+                        <img src="images/bissap.jpg"
+                            alt="Jus de Bissap maison" loading="lazy"
+                            onerror="this.style.display='none';this.parentElement.querySelector('.dish-emoji-fallback').style.display='flex';" />
+                        <span class="dish-emoji-fallback" style="display:none;">🌺</span>
+                    </div>
+                    <div class="dish-body">
+                        <div class="dish-name" data-fr="Jus de Bissap maison" data-en="Homemade Bissap juice">Jus de Bissap maison
+                        </div>
+                        <div class="dish-desc" data-fr="Fleurs d'hibiscus fraîches, sucre de canne, menthe"
+                            data-en="Fresh hibiscus flowers, cane sugar, mint">Fleurs d'hibiscus fraîches, sucre de canne, menthe
+                        </div>
+                        <div class="dish-footer"><span class="dish-price">800 <sub>FCFA</sub></span></div>
+                    </div>
+                </div>
+
+                <!-- ============================================================
+                   DISH 13 - Gingembre citron pressé (Boisson)
+              ============================================================ -->
+                <div class="dish" data-cat="boissons" data-name-fr="gingembre citron pressé" data-name-en="fresh ginger lemon">
+                    <div class="dish-img">
+                        <span class="dish-badge" data-fr="Boisson" data-en="Drink">Boisson</span>
+                        <!-- ⬇️ INSÉREZ VOTRE IMAGE ICI ⬇️ -->
+                        <img src="images/jus de citron.jpg"
+                            alt="Gingembre citron pressé" loading="lazy"
+                            onerror="this.style.display='none';this.parentElement.querySelector('.dish-emoji-fallback').style.display='flex';" />
+                        <span class="dish-emoji-fallback" style="display:none;">🫚</span>
+                    </div>
+                    <div class="dish-body">
+                        <div class="dish-name" data-fr="Gingembre citron pressé" data-en="Fresh ginger lemon">Gingembre citron
+                            pressé</div>
+                        <div class="dish-desc" data-fr="Gingembre frais pressé, citron vert, légèrement épicé et rafraîchissant"
+                            data-en="Fresh-pressed ginger, lime, lightly spiced and refreshing">Gingembre frais pressé, citron
+                            vert,
+                            légèrement épicé et rafraîchissant</div>
+                        <div class="dish-footer"><span class="dish-price">1 000 <sub>FCFA</sub></span></div>
+                    </div>
+                </div>
+
+            </div><!-- fin dish-grid -->
+
+            <div class="menu-pdf">
+                <p data-fr="Téléchargez notre carte complète en format PDF" data-en="Download our complete menu as PDF">
+                    Téléchargez notre carte complète en format PDF</p>
+                <button class="btn btn-brown" onclick="dlMenu()" data-fr="📄 Télécharger le menu PDF"
+                    data-en="📄 Download PDF menu">📄 Télécharger le menu PDF</button>
+            </div>
+        </div>
+    </section>
+
+    <div class="kente"></div>
+
+    <!-- ═══ RESERVATION ═══ -->
+    <section id="reservation">
+        <div class="mx">
+            <div class="tc">
+                <span class="s-tag" data-fr="Réservation" data-en="Reservation">Réservation</span>
+                <h2 class="s-title s-title-lt" data-fr="Réservez votre table" data-en="Book your table">Réservez votre table
+                </h2>
+                <p class="s-lead s-lead-lt"
+                    data-fr="Garantissez votre place pour une expérience culinaire inoubliable. Confirmation sous 1 heure."
+                    data-en="Guarantee your seat for an unforgettable culinary experience. Confirmed within 1 hour.">
+                    Garantissez
+                    votre place pour une expérience culinaire inoubliable. Confirmation sous 1 heure.</p>
+            </div>
+            <div class="resv-grid">
+                <div class="resv-card">
+                    <div class="resv-title" data-fr="Formulaire de réservation" data-en="Reservation form">Formulaire de
+                        réservation</div>
+                    <div class="f-row">
+                        <div class="fg">
+                            <label class="fg-label" data-fr="Nom complet" data-en="Full name">Nom complet</label>
+                            <input class="inp inp-dark" type="text" id="rName" placeholder="Votre nom" />
+                        </div>
+                        <div class="fg">
+                            <label class="fg-label" data-fr="Téléphone" data-en="Phone">Téléphone</label>
+                            <input class="inp inp-dark" type="tel" id="rPhone" placeholder="+225 07 XX XX XX" />
+                        </div>
+                    </div>
+                    <div class="fg">
+                        <label class="fg-label" data-fr="Email (optionnel)" data-en="Email (optional)">Email (optionnel)</label>
+                        <input class="inp inp-dark" type="email" id="rEmail" placeholder="votre@email.com" />
+                    </div>
+                    <div class="f-row">
+                        <div class="fg">
+                            <label class="fg-label" data-fr="Date" data-en="Date">Date</label>
+                            <input class="inp inp-dark" type="date" id="rDate" />
+                        </div>
+                        <div class="fg">
+                            <label class="fg-label" data-fr="Heure" data-en="Time">Heure</label>
+                            <select id="rTime">
+                                <option value="">Choisir...</option>
+                                <option>12h30</option>
+                                <option>13h00</option>
+                                <option>13h30</option>
+                                <option>14h00</option>
+                                <option>18h00</option>
+                                <option>18h30</option>
+                                <option>19h00</option>
+                                <option>19h30</option>
+                                <option>20h00</option>
+                                <option>20h30</option>
+                                <option>21h00</option>
+                                <option>21h30</option>
+                                <option>22h00</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="fg">
+                        <label class="fg-label" data-fr="Nombre de personnes" data-en="Number of guests">Nombre de
+                            personnes</label>
+                        <select id="rGuests">
+                            <option>1 personne</option>
+                            <option>2 personnes</option>
+                            <option>3 personnes</option>
+                            <option>4 personnes</option>
+                            <option>5 personnes</option>
+                            <option>6 personnes</option>
+                            <option>7 personnes</option>
+                            <option>8 personnes</option>
+                            <option>9 personnes</option>
+                            <option>10 personnes ou plus</option>
+                        </select>
+                    </div>
+                    <div class="fg">
+                        <label class="fg-label" data-fr="Message spécial (optionnel)" data-en="Special message (optional)">
+                            Message
+                            spécial (optionnel)</label>
+                        <textarea class="inp inp-dark" id="rMsg" rows="4"
+                            placeholder="Anniversaire, allergies, préférences..."></textarea>
+                    </div>
+                    <button class="btn btn-gold" style="width:100%;padding:clamp(12px,1.5vw,15px);" onclick="submitResv()"
+                        data-fr="✅ Confirmer la réservation" data-en="✅ Confirm reservation">✅ Confirmer la réservation</button>
+                </div>
+                <div class="resv-info">
+                    <h3 data-fr="Informations pratiques" data-en="Practical information">Informations pratiques</h3>
+                    <div class="r-row">
+                        <div class="r-ico">🕐</div>
+                        <div class="r-txt"><strong data-fr="Déjeuner" data-en="Lunch">Déjeuner</strong><span>12h30 –
+                                14h30</span>
+                        </div>
+                    </div>
+                    <div class="r-row">
+                        <div class="r-ico">🌙</div>
+                        <div class="r-txt"><strong data-fr="Dîner" data-en="Dinner">Dîner</strong><span>18h00 –
+                                22h30</span></div>
+                    </div>
+                    <div class="r-row">
+                        <div class="r-ico">
+                            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"
+                                    fill="#C8A84B" />
+                                <circle cx="12" cy="9" r="2.5" fill="#2C1508" />
+                            </svg>
+                        </div>
+                        <div class="r-txt"><strong data-fr="Adresse" data-en="Address">Adresse</strong><span
+                                data-fr="Route d'Abidjan, Yamoussoukro, Côte d'Ivoire"
+                                data-en="Abidjan Road, Yamoussoukro, Côte d'Ivoire">Route d'Abidjan, Yamoussoukro, Côte
+                                d'Ivoire</span>
+                        </div>
+                    </div>
+                    <div class="r-row">
+                        <div class="r-ico">
+                            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"
+                                    fill="#C8A84B" />
+                            </svg>
+                        </div>
+                        <div class="r-txt"><strong data-fr="Téléphone" data-en="Phone">Téléphone</strong><span><a
+                                    href="tel:0748561317" style="color:var(--gold);">07 48 56 13 17</a></span></div>
+                    </div>
+                    <div class="r-row">
+                        <div class="r-ico">ℹ️</div>
+                        <div class="r-txt"><strong data-fr="Politique" data-en="Policy">Politique</strong><span
+                                data-fr="Confirmation sous 1h – Annulation gratuite 2h avant"
+                                data-en="Confirmed within 1h – Free cancellation 2h before">Confirmation sous 1h – Annulation
+                                gratuite
+                                2h avant</span></div>
+                    </div>
+                    <button class="wa-resv" onclick="waResv()">
+                        <div class="wa-ico">
+                            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+                            </svg>
+                        </div>
+                        <div>
+                            <strong data-fr="Réserver via WhatsApp" data-en="Book via WhatsApp">Réserver via WhatsApp</strong>
+                            <span data-fr="Réponse immédiate – rapide et simple" data-en="Immediate reply – fast and simple">
+                                Réponse
+                                immédiate – rapide et simple</span>
+                        </div>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="kente"></div>
+
+    <!-- ═══ GALLERY ═══ -->
+    <section id="gallery">
+        <div class="mx">
+            <div class="tc" style="margin-bottom:32px;">
+                <span class="s-tag" data-fr="Galerie" data-en="Gallery">Galerie</span>
+                <h2 class="s-title s-title-lt" data-fr="Un aperçu de l'Authentique" data-en="A glimpse of l'Authentique">Un
+                    aperçu de l'Authentique</h2>
+                <p class="s-lead s-lead-lt"
+                    data-fr="Notre cadre, nos plats et l'ambiance qui font de l'Authentique une adresse inoubliable."
+                    data-en="Our setting, dishes and atmosphere that make l'Authentique an unforgettable address.">Notre cadre,
+                    nos plats et l'ambiance qui font de l'Authentique une adresse inoubliable.</p>
+            </div>
+            <div class="gal-grid">
+                <!-- ============================================================
+                   GALLERY IMAGE 1 - Plat signature
+                   Remplacez l'URL src par votre image.
+              ============================================================ -->
+                <div class="gi tall" onclick="lbxOpen(0)">
+                    <div class="gi-img">
+                        <img src="images/food5.jpeg"
+                            alt="Foutou banane" loading="lazy"
+                            onerror="this.style.display='none';this.parentElement.querySelector('.gi-emoji-fallback').style.display='flex';" />
+                        <span class="gi-emoji-fallback" style="display:none;font-size:52px;">🍛</span>
+                    </div>
+                    <div class="gi-ov"><span class="gi-lbl" data-fr="Voir" data-en="View">Voir</span></div>
+                </div>
+
+                <!-- ============================================================
+                   GALLERY IMAGE 2 - Grillades
+              ============================================================ -->
+                <div class="gi s2 wide" onclick="lbxOpen(1)">
+                    <div class="gi-img">
+                        <img src="images/food3.jpeg"
+                            alt="Grillades " loading="lazy"
+                            onerror="this.style.display='none';this.parentElement.querySelector('.gi-emoji-fallback').style.display='flex';" />
+                        <span class="gi-emoji-fallback" style="display:none;font-size:52px;">🔥</span>
+                    </div>
+                    <div class="gi-ov"><span class="gi-lbl" data-fr="Voir" data-en="View">Voir</span></div>
+                </div>
+
+                <!-- ============================================================
+                   GALLERY IMAGE 3 - Terrasse / extérieur
+              ============================================================ -->
+                <div class="gi s2 wide" onclick="lbxOpen(2)">
+                    <div class="gi-img">
+                        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&h=350&fit=crop&crop=center&auto=format"
+                            alt="Terrasse du restaurant" loading="lazy"
+                            onerror="this.style.display='none';this.parentElement.querySelector('.gi-emoji-fallback').style.display='flex';" />
+                        <span class="gi-emoji-fallback" style="display:none;font-size:52px;">🏡</span>
+                    </div>
+                    <div class="gi-ov"><span class="gi-lbl" data-fr="Voir" data-en="View">Voir</span></div>
+                </div>
+
+                <!-- ============================================================
+                   GALLERY IMAGE 4 - Poisson
+              ============================================================ -->
+                <div class="gi tall" onclick="lbxOpen(3)">
+                    <div class="gi-img">
+                        <img src="images/pousson braise.jpg"
+                            alt="Poisson braisé frais" loading="lazy"
+                            onerror="this.style.display='none';this.parentElement.querySelector('.gi-emoji-fallback').style.display='flex';" />
+                        <span class="gi-emoji-fallback" style="display:none;font-size:52px;">🐟</span>
+                    </div>
+                    <div class="gi-ov"><span class="gi-lbl" data-fr="Voir" data-en="View">Voir</span></div>
+                </div>
+
+                <!-- ============================================================
+                   GALLERY IMAGE 5 - Boissons
+              ============================================================ -->
+                <div class="gi short" onclick="lbxOpen(4)">
+                    <div class="gi-img">
+                        <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=400&h=250&fit=crop&crop=center&auto=format"
+                            alt="Boissons locales" loading="lazy"
+                            onerror="this.style.display='none';this.parentElement.querySelector('.gi-emoji-fallback').style.display='flex';" />
+                        <span class="gi-emoji-fallback" style="display:none;font-size:52px;">🍹</span>
+                    </div>
+                    <div class="gi-ov"><span class="gi-lbl" data-fr="Voir" data-en="View">Voir</span></div>
+                </div>
+
+                <!-- ============================================================
+                   GALLERY IMAGE 6 - Ambiance / soirée
+              ============================================================ -->
+                <div class="gi short" onclick="lbxOpen(5)">
+                    <div class="gi-img">
+                        <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=400&h=250&fit=crop&crop=center&auto=format"
+                            alt="Ambiance du restaurant" loading="lazy"
+                            onerror="this.style.display='none';this.parentElement.querySelector('.gi-emoji-fallback').style.display='flex';" />
+                        <span class="gi-emoji-fallback" style="display:none;font-size:52px;">🎊</span>
+                    </div>
+                    <div class="gi-ov"><span class="gi-lbl" data-fr="Voir" data-en="View">Voir</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LIGHTBOX -->
+    <div class="lbx" id="lbx" role="dialog" aria-modal="true" aria-label="Galerie photo">
+        <button class="lbx-close" onclick="lbxClose()" aria-label="Fermer">✕</button>
+        <button class="lbx-arr lbx-prev" onclick="lbxNav(-1)" aria-label="Précédent">‹</button>
+        <div class="lbx-img" id="lbxImg">
+            <img id="lbxImage" src="" alt="" />
+            <span class="lbx-emoji-fallback" id="lbxEmoji"></span>
+        </div>
+        <div class="lbx-cap" id="lbxCap"></div>
+        <button class="lbx-arr lbx-next" onclick="lbxNav(1)" aria-label="Suivant">›</button>
+    </div>
+
+    <div class="kente"></div>
+
+    <!-- ═══ TESTIMONIALS ═══ -->
+    <div class="testi-strip">
+        <div class="mx tc">
+            <span class="s-tag" data-fr="Ce qu'ils disent" data-en="What they say">Ce qu'ils disent</span>
+            <h2 class="s-title s-title-lt" data-fr="Nos convives en parlent" data-en="Our guests speak about us">Nos convives
+                en parlent</h2>
+        </div>
+        <div class="mx">
+            <div class="testi-grid">
+                <div class="t-card">
+                    <div class="t-stars">★★★★★</div>
+                    <p class="t-text"
+                        data-fr='"Le meilleur attiéké poulet de Yamoussoukro ! Service impeccable et cadre magnifique."'
+                        data-en='"The best attiéké poulet in Yamoussoukro! Impeccable service and beautiful setting."'>"Le
+                        meilleur
+                        attiéké poulet de Yamoussoukro ! Service impeccable et cadre magnifique."</p>
+                    <div class="t-author">
+                        <div class="t-av" style="background:var(--gold);color:var(--brown);">KD</div>
+                        <div>
+                            <div class="t-name">Kouassi Daniel</div>
+                            <div class="t-from">Yamoussoukro</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="t-card">
+                    <div class="t-stars">★★★★★</div>
+                    <p class="t-text"
+                        data-fr='"Un vrai voyage culinaire ! Les grillades sont exceptionnelles, les jus frais délicieux."'
+                        data-en='"A real culinary journey! The grills are exceptional, the fresh juices delicious."'>"Un vrai
+                        voyage
+                        culinaire ! Les grillades sont exceptionnelles, les jus frais délicieux."</p>
+                    <div class="t-author">
+                        <div class="t-av" style="background:var(--brown-md);color:var(--cream);">AF</div>
+                        <div>
+                            <div class="t-name">Amani Fatou</div>
+                            <div class="t-from">Abidjan</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="t-card">
+                    <div class="t-stars">★★★★☆</div>
+                    <p class="t-text"
+                        data-fr='"Poisson braisé excellent, accueil très chaleureux. Je recommande vivement à tous !"'
+                        data-en='"Excellent braised fish, very warm welcome. I highly recommend to everyone!"'>"Poisson braisé
+                        excellent, accueil très chaleureux. Je recommande vivement à tous !"</p>
+                    <div class="t-author">
+                        <div class="t-av" style="background:var(--gold-dk);color:var(--cream);">MB</div>
+                        <div>
+                            <div class="t-name">Marc Bédié</div>
+                            <div class="t-from">Bouaké</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="t-card">
+                    <div class="t-stars">★★★★★</div>
+                    <p class="t-text"
+                        data-fr='"Idéal pour les repas en famille. Cadre authentique, prix raisonnables et générosité des portions."'
+                        data-en='"Ideal for family meals. Authentic setting, reasonable prices and generous portions."'>"Idéal
+                        pour
+                        les repas en famille. Cadre authentique, prix raisonnables et générosité des portions."</p>
+                    <div class="t-author">
+                        <div class="t-av" style="background:#5a2890;color:var(--cream);">SY</div>
+                        <div>
+                            <div class="t-name">Séraphin Yao</div>
+                            <div class="t-from">Yamoussoukro</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="kente"></div>
+
+    <!-- ═══ REVIEWS ═══ -->
+    <section id="reviews">
+        <div class="mx">
+            <div class="tc" style="margin-bottom:32px;">
+                <span class="s-tag" data-fr="Avis Clients" data-en="Customer Reviews">Avis Clients</span>
+                <h2 class="s-title" data-fr="Ce que disent nos convives" data-en="What our guests say">Ce que disent nos
+                    convives</h2>
+                <div class="score-row">
+                    <div class="score-big">4.8</div>
+                    <div>
+                        <span class="score-stars">★★★★★</span>
+                        <div class="score-sub" data-fr="sur 5 – basé sur 120+ avis" data-en="out of 5 – based on 120+ reviews">
+                            sur 5
+                            – basé sur 120+ avis</div>
+                    </div>
+                </div>
+            </div>
+            <div class="rev-grid">
+                <div class="rev-card">
+                    <div class="rev-q">"</div>
+                    <div class="rev-stars">★★★★★</div>
+                    <p class="rev-text" data-fr='"Une expérience inoubliable. La sauce graine était absolument divine !"'
+                        data-en='"An unforgettable experience. The palm nut sauce was absolutely divine!"'>"Une expérience
+                        inoubliable. La sauce graine était absolument divine !"</p>
+                    <div class="rev-by">
+                        <div class="rev-av" style="background:var(--gold);color:var(--brown);">NA</div>
+                        <div>
+                            <div class="rev-name">Nadia Assié</div>
+                            <div class="rev-date" data-fr="il y a 3 jours" data-en="3 days ago">il y a 3 jours</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="rev-card">
+                    <div class="rev-q">"</div>
+                    <div class="rev-stars">★★★★★</div>
+                    <p class="rev-text" data-fr='"Le meilleur attiéké poulet, sans aucun doute. Service chaleureux et rapide."'
+                        data-en='"The best attiéké poulet, without a doubt. Warm and fast service."'>"Le meilleur attiéké
+                        poulet,
+                        sans aucun doute. Service chaleureux et rapide."</p>
+                    <div class="rev-by">
+                        <div class="rev-av" style="background:var(--brown-md);color:var(--cream);">TB</div>
+                        <div>
+                            <div class="rev-name">Théodore Boni</div>
+                            <div class="rev-date" data-fr="il y a 1 semaine" data-en="1 week ago">il y a 1 semaine</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="rev-card">
+                    <div class="rev-q">"</div>
+                    <div class="rev-stars">★★★★☆</div>
+                    <p class="rev-text" data-fr='"Très bonne adresse sur la route d\' Abidjan. Poisson braisé savoureux et
+                        personnel souriant."'
+                        data-en='"Very good address on the Abidjan road. Flavourful braised fish and smiling staff."'>"Très
+                        bonne
+                        adresse sur la route d'Abidjan. Poisson braisé savoureux et personnel souriant."</p>
+                    <div class="rev-by">
+                        <div class="rev-av" style="background:var(--gold-dk);color:var(--cream);">CK</div>
+                        <div>
+                            <div class="rev-name">Christelle Koffi</div>
+                            <div class="rev-date" data-fr="il y a 2 semaines" data-en="2 weeks ago">il y a 2 semaines</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="rev-form">
+                <h3 data-fr="Partagez votre expérience" data-en="Share your experience">Partagez votre expérience</h3>
+                <div>
+                    <label
+                        style="display:block;font-size:10px;letter-spacing:2px;text-transform:uppercase;font-weight:600;color:var(--brown-md);margin-bottom:9px;text-align:center;font-family:'Jost',-apple-system,BlinkMacSystemFont,sans-serif;"
+                        data-fr="Votre note" data-en="Your rating">Votre note</label>
+                    <div class="star-pick" id="starPick" role="group" aria-label="Note">
+                        <span onclick="setRating(1)" role="button" tabindex="0">★</span>
+                        <span onclick="setRating(2)" role="button" tabindex="0">★</span>
+                        <span onclick="setRating(3)" role="button" tabindex="0">★</span>
+                        <span onclick="setRating(4)" role="button" tabindex="0">★</span>
+                        <span onclick="setRating(5)" role="button" tabindex="0">★</span>
+                    </div>
+                </div>
+                <div class="fg">
+                    <label class="fg-label fg-label-lt" data-fr="Votre nom" data-en="Your name">Votre nom</label>
+                    <input class="inp inp-light" type="text" id="revName" placeholder="Jean Dupont" />
+                </div>
+                <div class="fg">
+                    <label class="fg-label fg-label-lt" data-fr="Votre avis" data-en="Your review">Votre avis</label>
+                    <textarea class="inp inp-light" id="revText" rows="4" placeholder="Partagez votre expérience au restaurant..."
+                        style="width:100%;background:var(--warm-white);border:1.5px solid rgba(200,168,75,.22);border-radius:var(--r);padding:12px 16px;font-family:'Jost',-apple-system,BlinkMacSystemFont,sans-serif;font-size:14.5px;color:var(--brown);outline:none;resize:vertical;min-height:95px;transition:border-color var(--trans);"></textarea>
+                </div>
+                <button class="btn btn-brown" style="width:100%;padding:clamp(12px,1.5vw,14px);justify-content:center;"
+                    onclick="submitRev()" data-fr="📝 Publier mon avis" data-en="📝 Publish my review">📝 Publier mon
+                    avis</button>
+            </div>
+        </div>
+    </section>
+
+    <div class="kente"></div>
+
+    <!-- ═══ CONTACT ═══ -->
+    <section id="contact">
+        <div class="mx">
+            <div class="tc" style="margin-bottom:36px;">
+                <span class="s-tag" data-fr="Nous Trouver" data-en="Find Us">Nous Trouver</span>
+                <h2 class="s-title" data-fr="Venez nous rendre visite" data-en="Come visit us">Venez nous rendre visite</h2>
+            </div>
+            <div class="contact-grid">
+                <div>
+                    <div class="c-info">
+                        <div class="c-item">
+                            <div class="c-ico">
+                                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"
+                                        fill="#C8A84B" />
+                                    <circle cx="12" cy="9" r="2.5" fill="#2C1508" />
+                                </svg>
+                            </div>
+                            <div>
+                                <strong data-fr="Adresse" data-en="Address">Adresse</strong>
+                                <span data-fr="Route d'Abidjan, Yamoussoukro, Côte d'Ivoire"
+                                    data-en="Abidjan Road, Yamoussoukro, Côte d'Ivoire">Route d'Abidjan, Yamoussoukro, Côte
+                                    d'Ivoire</span>
+                            </div>
+                        </div>
+                        <div class="c-item">
+                            <div class="c-ico">
+                                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"
+                                        fill="#C8A84B" />
+                                </svg>
+                            </div>
+                            <div>
+                                <strong data-fr="Téléphone" data-en="Phone">Téléphone</strong>
+                                <span><a href="tel:0748561317" style="font-weight:700;color:var(--brown);">07 48 56 13
+                                        17</a></span>
+                            </div>
+                        </div>
+                        <div class="c-item">
+                            <div class="c-ico">
+                                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"
+                                        fill="#C8A84B" />
+                                </svg>
+                            </div>
+                            <div>
+                                <strong data-fr="Email" data-en="Email">Email</strong>
+                                <span><a href="mailto:contact@restaurant-authentique.ci"
+                                        style="color:var(--brown);">contact@restaurant-authentique.ci</a></span>
+                            </div>
+                        </div>
+                        <div class="c-item">
+                            <div class="c-ico">
+                                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67V7z"
+                                        fill="#C8A84B" />
+                                </svg>
+                            </div>
+                            <div>
+                                <strong data-fr="Horaires" data-en="Hours">Horaires</strong>
+                                <span data-fr="Déjeuner 12h30–14h30 · Dîner 18h00–22h30"
+                                    data-en="Lunch 12:30–14:30 · Dinner 18:00–22:30">Déjeuner 12h30–14h30 · Dîner
+                                    18h00–22h30</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="c-btns">
+                        <a href="tel:0748561317" class="cb cb-call">
+                            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
+                            </svg>
+                            <span data-fr="Appeler" data-en="Call">Appeler</span>
+                        </a>
+                        <a href="https://wa.me/2250748561317" target="_blank" rel="noopener" class="cb cb-wa">
+                            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+                            </svg>
+                            WhatsApp
+                        </a>
+                        <a href="mailto:contact@restaurant-authentique.ci" class="cb cb-mail">
+                            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+                            </svg>
+                            Email
+                        </a>
+                    </div>
+                    <div class="c-soc">
+                        <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"
+                            class="soc-fb">
+                            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                            </svg>
+                        </a>
+                        <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"
+                            class="soc-ig">
+                            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+                            </svg>
+                        </a>
+                        <a href="https://tiktok.com" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok"
+                            class="soc-tt">
+                            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z" />
+                            </svg>
+                        </a>
+                        <a href="https://wa.me/2250748561317" target="_blank" rel="noopener" aria-label="WhatsApp"
+                            title="WhatsApp" class="soc-wa">
+                            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="c-map">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3963.0!2d-5.2767!3d6.8276!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNsKwNDknMzkuNCJOIDXCsDE2JzM2LjEiVw!5e0!3m2!1sfr!2sci!4v1234567890"
+                        title="Localisation Restaurant l'Authentique" allowfullscreen loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+            <div class="cf-wrap">
+                <h3 data-fr="Envoyez-nous un message" data-en="Send us a message">Envoyez-nous un message</h3>
+                <div class="cf-grid">
+                    <div class="fg"><label class="fg-label fg-label-lt" data-fr="Nom complet" data-en="Full name">Nom
+                            complet</label><input class="inp inp-light" type="text" id="cfName" placeholder="Votre nom" /></div>
+                    <div class="fg"><label class="fg-label fg-label-lt" data-fr="Email" data-en="Email">Email</label><input
+                            class="inp inp-light" type="email" id="cfEmail" placeholder="email@exemple.com" /></div>
+                    <div class="fg cf-full"><label class="fg-label fg-label-lt" data-fr="Sujet"
+                            data-en="Subject">Sujet</label><input class="inp inp-light" type="text" id="cfSubj"
+                            placeholder="Comment pouvons-nous vous aider ?" /></div>
+                    <div class="fg cf-full"><label class="fg-label fg-label-lt" data-fr="Message"
+                            data-en="Message">Message</label><textarea id="cfMsg" placeholder="Votre message..."></textarea>
+                    </div>
+                </div>
+                <button class="btn btn-gold" onclick="submitContact()" data-fr="📨 Envoyer le message"
+                    data-en="📨 Send message">📨 Envoyer le message</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ FOOTER (new) ═══ -->
+    <footer>
+        <p>© 2026 LumaStack. All rights reserved.</p>
+    </footer>
+
+    <!-- FLOATING BUTTONS -->
+    <div class="floaters">
+        <div class="fl-wrap">
+            <span class="fl-tip" data-fr="Appeler le restaurant" data-en="Call the restaurant">Appeler le restaurant</span>
+            <a href="tel:0748561317" class="fl fl-ph" aria-label="Appeler">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
+                </svg>
+            </a>
+        </div>
+        <div class="fl-wrap">
+            <span class="fl-tip">WhatsApp</span>
+            <a href="https://wa.me/2250748561317" target="_blank" rel="noopener" class="fl fl-wa" aria-label="WhatsApp">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+                </svg>
+            </a>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
